@@ -1,0 +1,11 @@
+/* src/index.css */
+:root {
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  background-color: #08111f;
+  color: #f4f7fb;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
